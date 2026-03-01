@@ -69,6 +69,8 @@ Uit de Live TV categorie kan je kiezen tussen de verschillende zenders. Op het m
 *Deze zenders volgen een programma/schema. Raadpleeg de zendergids voor het schema te bekijken.
 
 
+## Aanvragen van content
+Zie de handleiding voor [Loket](./QuickStart:-Loket).
 
 
 ***
